@@ -1,0 +1,20 @@
+diff --git a/node_modules/react-native-usb-serialport-for-android/android/build.gradle b/node_modules/react-native-usb-serialport-for-android/android/build.gradle
+index da7756d..680c7e2 100644
+--- a/node_modules/react-native-usb-serialport-for-android/android/build.gradle
++++ b/node_modules/react-native-usb-serialport-for-android/android/build.gradle
+@@ -3,7 +3,6 @@ buildscript {
+         repositories {
+             google()
+             mavenCentral()
+-            jcenter()
+         }
+ 
+         dependencies {
+@@ -51,7 +50,6 @@ repositories {
+     maven { url 'https://jitpack.io' }
+     google()
+     mavenCentral()
+-    jcenter()
+ }
+ 
+ dependencies {

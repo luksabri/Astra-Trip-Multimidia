@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "AstraDashboard",
+    "slug": "AstraDashboard",
+    "version": "1.0.0",
+    "orientation": "landscape",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.luksabri.AstraDashboard"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0C",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "android.permission.BLUETOOTH",
+        "android.permission.BLUETOOTH_ADMIN",
+        "android.permission.BLUETOOTH_CONNECT",
+        "android.permission.BLUETOOTH_SCAN",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.luksabri.AstraDashboard"
+    },
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "e3863de4-79f1-411f-81cb-eef1b3d922b5"
+      }
+    }
+  }
+}
